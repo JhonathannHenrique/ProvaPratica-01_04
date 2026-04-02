@@ -62,8 +62,4 @@ O painel de visualização dinâmico de leitura.
 
 | Login / Cadastro | Listagem Home | Detalhes e Add |
 | --- | --- | --- |
-| ![Login](<img width="1440" height="811" alt="image" src="https://github.com/user-attachments/assets/87178b62-ae00-4813-ab60-180fb001ecb5" />
-) ![Cadastro](<img width="1440" height="812" alt="image" src="https://github.com/user-attachments/assets/c6ea4b10-0bdd-4941-a491-d95ad2290338" />
-) | ![Home](<img width="1439" height="813" alt="image" src="https://github.com/user-attachments/assets/cfd58840-16b5-45c6-92b7-8545f7d623f6" />
-) | ![Detalhes](<img width="1439" height="812" alt="image" src="https://github.com/user-attachments/assets/22679eba-c21a-4222-98fe-7ac18908d8cf" />
-) |
+| <img src="https://github.com/user-attachments/assets/87178b62-ae00-4813-ab60-180fb001ecb5" width="400" alt="Login"> <br><br> <img src="https://github.com/user-attachments/assets/c6ea4b10-0bdd-4941-a491-d95ad2290338" width="400" alt="Cadastro"> | <img src="https://github.com/user-attachments/assets/cfd58840-16b5-45c6-92b7-8545f7d623f6" width="400" alt="Home"> | <img src="https://github.com/user-attachments/assets/22679eba-c21a-4222-98fe-7ac18908d8cf" width="400" alt="Detalhes"> |
