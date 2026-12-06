@@ -58,8 +58,12 @@ O painel de visualização dinâmico de leitura.
 
 ## Prints das Telas e Evidências
 
-> **Nota para avaliação:** Coloque/Injete as imagens de print do seu projeto nas rotulagens markdown logo abaixo:
-
 | Login / Cadastro | Listagem Home | Detalhes e Add |
 | --- | --- | --- |
 | <img src="https://github.com/user-attachments/assets/87178b62-ae00-4813-ab60-180fb001ecb5" width="400" alt="Login"> <br><br> <img src="https://github.com/user-attachments/assets/c6ea4b10-0bdd-4941-a491-d95ad2290338" width="400" alt="Cadastro"> | <img src="https://github.com/user-attachments/assets/cfd58840-16b5-45c6-92b7-8545f7d623f6" width="400" alt="Home"> | <img src="https://github.com/user-attachments/assets/22679eba-c21a-4222-98fe-7ac18908d8cf" width="400" alt="Detalhes"> |
+
+---
+
+Visão geral do repositório: [README da raiz](../README.md).
+
+**Autor:** Jhonathan Henrique · [jhonathanhenrique.com.br](https://jhonathanhenrique.com.br) · [LinkedIn](https://www.linkedin.com/in/jhonathannhenrique/)
